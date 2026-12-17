@@ -1,0 +1,13 @@
+{
+ "version": 1006,
+ "url": "https://raw.githubusercontent.com/CristoXD73/carthing-elantra-updates/main/updates/1006.swu",
+ "sha256": "e329b335be117ed090b3e7278c8fae9525a5703c4032887546a07b32f2300b2a",
+ "size": 2886644,
+ "notes": "Elantra screen: car photo, big Now Playing, car audio and iPhone links",
+ "mode": "now",
+ "files": [
+  {
+   "name": "carthing-ui"
+  }
+ ]
+}
